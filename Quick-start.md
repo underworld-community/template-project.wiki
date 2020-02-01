@@ -1,5 +1,7 @@
 A Quick start guide to help you create your own underworld-community repository with the provided template:
 
+***
+
 ### 1. Use the template repository to make your own GitHub repository.
 Look for the green button "Use this template".
 
