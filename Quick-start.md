@@ -8,8 +8,8 @@ Look for the green button "Use this template".
 ### 2. Update the README.md file.
 Add information about your own repository. Retain the metadata table to provide quick information to others.
    
-### 3. Add your model files, e.g. \*.ipynb or \*.py to the top level of your repository. 
-Be mindful of adding large data files, git isn't designed for that. Perhaps add links to data stores if required.
+### 3. Add your model files to the top level of your repository. 
+For example `.ipynb` or `.py` script. Be mindful of adding large data files, git isn't designed for that. Perhaps add links to data stores if required.
 
 ### 4. Give some sensible metadata.
 This will assist others in the underworld-community to understand the model.
