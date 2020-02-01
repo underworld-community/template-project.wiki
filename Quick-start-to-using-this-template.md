@@ -1,0 +1,15 @@
+A Quick start guide to creating your own underworld-community repository with the provided template:
+
+### 1. Use the template repository to make your own GitHub repository.
+Look for the green button "Use this template"
+
+### 2. Update the README.md file.
+Add information on your own repository. Retain the metadata table to provide quick information to others.
+   
+### 3. Add your model files, e.g. \*.ipynb or \*.py to the top level of your repository. 
+Be mindful of adding large data files, git isn't designed for that. Perhaps add links to data stores if required.
+
+### 4. Give some sensible metadata.
+
+### 5. If applicable add a MyBinderHub link and share with collaborators.
+See https://mybinder.org/ to generate a link or badge
