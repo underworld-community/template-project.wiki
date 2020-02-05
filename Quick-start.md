@@ -7,7 +7,8 @@ Look for the green button "Use this template".
 
 ### 2. Remove the existing model files. 
 Keep the existing `Dockerfile` and `README.md` but remove all other files.
-`git rm RayTay.ipynb VrmsCaseA.txt *.png`
+   
+   `git rm RayTay.ipynb VrmsCaseA.txt *.png`
    
 ### 3. Add your model files to the top level of your repository. 
 For example `.ipynb` or `.py` script. Be mindful of adding large data files, git isn't designed for that. Perhaps add links to data stores if required.
